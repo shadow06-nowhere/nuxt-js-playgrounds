@@ -1,0 +1,20 @@
+const serviceResponseData = {
+  "thank-you": {
+    "title": "",
+    "school": "School was started {year} and till {till}"
+  },
+  "delivery-section": { "title": "Delivery section" },
+  "courior-section": { "title": "Courier section" },
+  "contact-section": {
+    "title": "Contact section",
+    "connect": {
+      "viaPhone": "You need to connect via phone number {phonenumber}",
+      "viaEmail": "You will reach to us via email {mailId}"
+    }
+  }
+}
+const years = [2000, 2001, 2002, 2003, 2004, 2005];
+const users = [['school','kidzee'], ['name', 'PQR'], ['school','sane guruji']]
+const prices = { apple: 100, banana: 50.20, mango: 'sr' };
+let updatedPrices = {}
+updatedPrices = Object.entries(prices)
